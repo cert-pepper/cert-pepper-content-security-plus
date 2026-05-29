@@ -1,0 +1,26 @@
+[project]
+name = "cert-pepper-content-security-plus"
+version = "0.1.0"
+description = "CompTIA Security+ SY0-701 authored markdown content for CertPepper."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = []
+
+[project.entry-points."cert_pepper.content_packs"]
+security-plus = "cert_pepper_content_security_plus:get_content_root"
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cert_pepper_content_security_plus = ["content/**/*"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
