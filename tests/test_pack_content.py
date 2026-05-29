@@ -20,6 +20,6 @@ def test_pack_content_exists_and_parses():
     acronyms = parse_acronyms(root / "acronyms.md")
 
     assert exam.name
-    assert len(questions) > 0
-    assert len(flashcards) > 0
-    assert len(acronyms) > 0
+    assert len(questions) == 228
+    assert len(flashcards) == 135
+    assert len(acronyms) == 247

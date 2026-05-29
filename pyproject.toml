@@ -23,5 +23,6 @@ cert_pepper_content_security_plus = ["content/**/*"]
 
 [dependency-groups]
 dev = [
+    "cert-pepper @ file:///home/ubuntu/.config/superpowers/worktrees/cert-pepper/content-packs",
     "pytest>=9.0.3",
 ]
