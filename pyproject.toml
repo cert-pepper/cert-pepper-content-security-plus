@@ -23,6 +23,7 @@ cert_pepper_content_security_plus = ["content/**/*"]
 
 [dependency-groups]
 dev = [
-    "cert-pepper @ file:///home/ubuntu/.config/superpowers/worktrees/cert-pepper/content-packs",
+    "pydantic>=2.6.0",
     "pytest>=9.0.3",
+    "pyyaml>=6.0.0",
 ]
