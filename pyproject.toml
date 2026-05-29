@@ -12,7 +12,7 @@ dependencies = []
 security-plus = "cert_pepper_content_security_plus:get_content_root"
 
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
